@@ -6,20 +6,18 @@ body {
 .container {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
     background-color: #1F2937;
+    padding: 0 198px;
 }
 
 /*header*/
 
 .header {
     display: flex;
-    justify-content: center;
-    gap: 650px;
     align-items: baseline;
-    padding: 16px;
-    
+    padding: 16px 0;
 }
 
 .header-text {
@@ -42,24 +40,28 @@ a {
     font-size: 18px;
 }
 
+.header-links {
+    margin-left: 320px;
+}
+
 
 /*hero*/
 
 .hero {
     display: flex;
     margin: auto;
-    padding: 120px 198px;
-    justify-content: space-between;
+    padding: 120px 0;
+    padding-top: 100px;
+    gap: 20px;
 }
 
 .hero-info {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    flex-wrap: wrap;
-    flex-basis: 37%;
-    gap: 8px;
+    flex-basis: 50%;
     color: #E5E7EB;
+    gap: 14px;
     font-size: 18px;
 }
 
@@ -78,13 +80,55 @@ button {
 .placeholder {
     background-color: #979797af;
     color: white;
+    font-size: 16px;
     text-align: center;
-    padding: 110px 180px;
+    max-width: 450px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .signup {
     padding: 10px;
     font-size: 16px;
     font-weight: bolder;
-    width: 120px;
+    max-width: 120px;
+    width: 100%;
+}
+
+/*info*/
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 290px;
+    gap: 52px;
+}
+
+.info-header {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.cards-container {
+    display: flex;
+    gap: 64px;
+    text-align: center;
+}
+
+.card {
+    border:6px solid #3882F6;
+    border-radius: 16px;
+    flex: 0 1 auto;
+    padding: 100px;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 22px;
 }
