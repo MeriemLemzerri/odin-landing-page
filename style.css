@@ -104,6 +104,7 @@ button {
     flex-direction: column;
     align-items: center;
     padding: 48px 290px;
+    padding-bottom: 180px;
     gap: 52px;
 }
 
