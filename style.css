@@ -95,6 +95,7 @@ button {
     font-weight: bolder;
     max-width: 120px;
     width: 100%;
+    border-color: #3882F6;
 }
 
 /*info*/
@@ -154,4 +155,34 @@ button {
    font-weight: 900;
    align-self: flex-end;
    padding: 12px;
+}
+
+/*action*/
+
+.action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3882F6;
+    border-radius: 8px;
+    color: white;
+    margin: 80px 190px;
+    padding: 50px 100px;
+}
+
+.call {
+    display: flex;
+    flex-direction: column;
+}
+
+.call-header {
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.call-signup {
+    border: 2px solid white;
+    font-weight: 900;
+    font-size: 14px;
+    padding: 6px 30px;
 }
