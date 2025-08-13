@@ -24,10 +24,7 @@ odin-landing-page/
 ├── style.css
 ├── images/
 │ ├── hero.png
-│ ├── pic1.png
-│ └── pic2.png
-│ └── pic3.png
-│ └── pic4.png
+│ ├── flower.png
 └── README.md
 
 ## Development Process
