@@ -104,7 +104,7 @@ button {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 48px 290px;
+    padding: 48px 400px;
     padding-bottom: 180px;
     gap: 52px;
 }
@@ -117,22 +117,24 @@ button {
 
 .cards-container {
     display: flex;
-    gap: 64px;
+    gap: 48px;
     text-align: center;
 }
 
 .card {
-    border:6px solid #3882F6;
+    border:4px solid #3882F6;
     border-radius: 16px;
     flex: 0 1 auto;
-    padding: 100px;
+    padding: 70px;
 }
 
 .box {
     display: flex;
     flex-direction: column;
     gap: 12px;
-    font-size: 22px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #5d5d5e;
 }
 
 /*quote*/
@@ -186,3 +188,4 @@ button {
     font-size: 14px;
     padding: 6px 30px;
 }
+
