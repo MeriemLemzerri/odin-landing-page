@@ -149,6 +149,7 @@ button {
     font-weight: 300;
     font-style: italic;
     padding: 120px 230px;
+    padding-bottom: 80px;
     gap: 8px;
 }
 
